@@ -17,4 +17,4 @@ Consulta [DEVLOG.md](DEVLOG.md) para ver la bitácora detallada de cada jornada.
 
 | Día | Reto | Estrellas | Crónica breve |
 | :---: | :--- | :---: | :--- |
-| 1 | [El cobertizo polvoriento](day1/es1_1.md) | ☆☆ | Un temporal deja a los aviones en tierra y nos endosan un tren navideño lleno de polvo y cajas sin inventario. Enunciado traducido y listos para cazar los tres ID más repetidos. |
+| 1 | [El cobertizo polvoriento](day1/es1_1.md) ([parte 2](day1/es1_2.md)) | ★☆ | Un temporal deja a los aviones en tierra y nos endosan un tren navideño lleno de polvo y cajas sin inventario. ¡Primera estrella al saco cazando los tres ID más repetidos! Ahora toca encontrar los tres más escasos para cargar chismes, chirimbolos y tornillos. |
